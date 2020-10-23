@@ -18,7 +18,7 @@ Hardware Support
 ===================     =================       ==============  ===================================
 Hardware                Model                   Status          Notes
 ===================     =================       ==============  ===================================
-Embedded Controller     ene-kb3930              In progress     Power off and access to LEDs
+Embedded Controller     ene-kb3930              Mainline (5.9)
 Power Button            ariel-pwrbutton         In progress
 Status LEDs             leds-ariel              Mainline (5.8)  Depends on ene-kb3930 to work
 Audio Codec             ce506                   Not started
