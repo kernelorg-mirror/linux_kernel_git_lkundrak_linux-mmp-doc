@@ -87,7 +87,7 @@ Mount the boot partitions and make some room::
 Create the uImages::
 
   # cat /mnt/vmlinuz-* /mnt/dtb-*/mmp3-dell-ariel.dtb >/mnt/zImage
-  # mkimage -A arm -O linux -C none  -T kernel -a 0x00008000 -e 0x00008000 -d /mnt/zImage /mnt/uImage
+  # mkimage -A arm -O linux -C none  -T kernel -a 0x00008000 -e 0x00008000 -d /mnt/zImage /mnt/efi/uImage
   Image Name:
   Created:      Tue May 12 13:24:10 2020
   Image Type:   ARM Linux Kernel Image (uncompressed)
