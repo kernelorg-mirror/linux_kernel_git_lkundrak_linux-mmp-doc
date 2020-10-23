@@ -28,6 +28,29 @@ RTC                     ds1338                  Mainline
 Firmware Flash          w25q32                  Mainline
 ===================     =================       ==============  ===================================
 
+Connecting the console
+----------------------
+
+Connecting to the board's console serial port is a good idea for initial
+installation and at least until the DRM driver is mainlined.
+
+The UART serial port is located on the CN4502 connector with the following
+pinout (with the pins on the right side, the silk screen marking on the left of
+it)::
+
+             ___
+            |   |
+    CN4502  | o | TX
+    Debug   | o |
+    Conn1   | o | RX
+            | o | GND
+    B       | o |
+            |___|
+
+
+Configure your favorite terminal programs with 115200 baud, 8 bits, no
+parity and stop bits (115200 8N1) and you're good to go.
+
 Booting with WLoader
 --------------------
 
