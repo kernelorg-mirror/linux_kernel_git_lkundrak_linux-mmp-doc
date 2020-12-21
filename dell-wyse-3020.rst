@@ -15,18 +15,18 @@ WLoader.
 Hardware Support
 ----------------
 
-===================     =================       ==============  ===================================
-Hardware                Model                   Status          Notes
-===================     =================       ==============  ===================================
+===================     =================       ===============
+Hardware                Model                   Status
+===================     =================       ===============
 Embedded Controller     ene-kb3930              Mainline (5.9)
-Power Button            ariel-pwrbutton         In progress
-Status LEDs             leds-ariel              Mainline (5.8)  Depends on ene-kb3930 to work
-Audio Codec             ce506                   Not started
-Power Regulator         88pm867                 Mainline
+Power Button            ariel-pwrbutton         Mainline (5.11)
+Status LEDs             leds-ariel              Mainline (5.8)
 Video Encoder           ch7033                  Mainline (5.8)
+Power Regulator         88pm867                 Mainline
 RTC                     ds1338                  Mainline
 Firmware Flash          w25q32                  Mainline
-===================     =================       ==============  ===================================
+Audio Codec             ce506                   Not started
+===================     =================       ===============
 
 Connecting the console
 ----------------------
