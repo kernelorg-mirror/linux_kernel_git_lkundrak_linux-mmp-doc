@@ -41,9 +41,9 @@ it)::
              ___
             |   |
     CN4502  | o | TX
-    Debug   | o |
-    Conn1   | o | RX
-            | o | GND
+    Debug   | o | RX
+    Conn1   | o | GND
+            | o |
     B       | o |
             |___|
 
