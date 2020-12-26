@@ -9,6 +9,7 @@ Linux on Marvell MMP
 
    olpc-xo
    dell-wyse-3020
+   hwdoc/index
 
 .. index
 
