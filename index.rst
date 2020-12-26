@@ -4,7 +4,7 @@ Linux on Marvell MMP
 ====================
 
 .. toctree::
-   :maxdepth: 1
+   :maxdepth: 2
    :caption: Contents:
 
    olpc-xo

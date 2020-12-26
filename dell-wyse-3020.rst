@@ -12,6 +12,12 @@ It comes with "WLoader" firmware, but can be flashed with Open Firmware. Open
 Firmware is 100% free software and provides better Device Tree support than
 WLoader.
 
+.. toctree::
+   :maxdepth: 1
+   :caption: Contents:
+
+   dell-wyse-3020/connectors
+
 Hardware Support
 ----------------
 
