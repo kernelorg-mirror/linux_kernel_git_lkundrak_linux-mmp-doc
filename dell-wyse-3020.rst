@@ -61,6 +61,10 @@ uImages. There's basically zero configuration for it, but aparently it
 reads a file called wloader.conf, which tells it which kernel and initrd
 to load.
 
+.. image:: dell-wyse-3020/wloader.png
+  :width: 697
+  :alt: WLoader information screen
+
 To start Linux on the machine, you need to prepare an USB flash stick with
 a Linux installation. The process destroys all data on the target volume,
 so make sure you pick the right one.  Substitute ``sdx`` in command below
@@ -145,6 +149,14 @@ boot it:
 1. Hold power button until the LED turns Green
 2. Keep pressing "P", default password is "Fireport"
 3. Choose boot from USB
+
+.. image:: dell-wyse-3020/wloader-password.png
+  :width: 697
+  :alt: Entering the password in WLoader
+
+.. image:: dell-wyse-3020/wloader-boot-order.png
+  :width: 697
+  :alt: Setting the Boot Order in WLoader
 
 Installing Open Firmware
 ------------------------
