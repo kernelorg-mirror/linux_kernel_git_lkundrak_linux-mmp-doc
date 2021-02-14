@@ -8,6 +8,7 @@ Linux on Marvell MMP
    :caption: Contents:
 
    olpc-xo
+   olpc-xo/olpc-xo-4
    dell-wyse-3020
    hwdoc/index
 

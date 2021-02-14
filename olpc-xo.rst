@@ -7,6 +7,10 @@ OLPC XO-1.75
 OLPC XO-1.75 is a MMP2-based laptop. It's reasonably well supported by the
 mainline kernel.
 
+This page mostly applies to OLPC XO-4, a similar laptop based on MMP3, as
+well. Consult the :ref:`olpc-xo/olpc-xo-4:OLPC XO-4` page for details about
+differencies.
+
 Hardware Support
 ----------------
 
