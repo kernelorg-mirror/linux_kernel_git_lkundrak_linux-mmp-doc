@@ -29,10 +29,6 @@ Marked on the PCB as follows::
   DEBUG
   CONN2
 
-.. list-table:: CN4501
-   :header-rows: 1
-
-
 ==========      ========
 Pin Number      Function
 ==========      ========
@@ -64,10 +60,6 @@ Marked on the PCB as follows::
   DEBUG
   CONN1
 
-.. list-table:: CN4502
-   :header-rows: 1
-
-
 ==========      ========
 Pin Number      Function
 ==========      ========
@@ -82,10 +74,6 @@ CN17
 ----
 
 Pin 1 faces front of the machine.
-
-.. list-table:: CN17
-   :header-rows: 1
-
 
 ==========      ========
 Pin Number      Function
